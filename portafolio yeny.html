@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio - YENY</title>
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <style>
+  /* Estilo general */
+body {
+  background-color: #fdf6ff; /* lavanda claro */
+  font-family: 'Segoe UI', sans-serif;
+  color: #333333;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Encabezado */
+header {
+  background-color: #6a1b9a;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Navegación */
+nav {
+  background-color: #eeeeee;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 15px;
+  font-weight: bold;
+  color: #6a1b9a;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+nav a:hover {
+  color: #4a0072;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: #6a1b9a;
+  text-align: center;
+  margin-top: 15px;
+}
+
+/* Imagen de perfil */
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 10px;
+  width: 200px;
+  max-width: 90%;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* Línea decorativa */
+hr {
+  border: none;
+  height: 6px;
+  width: 80%;
+  background-color: #b39ddb;
+  margin: 30px auto;
+  border-radius: 10px;
+}
+
+/* Secciones */
+section {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Texto descriptivo */
+.datos {
+  margin-top: 10px;
+  font-size: 18px;
+  line-height: 1.6;
+  padding: 0 10px;
+}
+
+/* Botones */
+.boton {
+  background-color: #5e446e;
+  color: rgb(99, 91, 91);
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+  margin: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s;
+}
+
+.boton:hover {
+  background-color: #4a0072;
+  transform: scale(1.05);
+}
+
+/* Íconos de redes sociales */
+.iconos-redes {
+  font-size: 24px;
+  color: #6a1b9a;
+  margin: 10px;
+  transition: transform 0.3s;
+}
+
+.iconos-redes:hover {
+  transform: scale(1.2);
+}
+
+/* Pie de página */
+footer {
+  background-color: #6a1b9a;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+  </style>
+</head>
+
+<body>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <a class="navbar-brand" href="#">PORTAFOLIO</a>
+    <div class="collapse navbar-collapse justify-content-end">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link active" href="#" onclick="mostrarSeccion('inicio')">INICIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="mostrarSeccion('acerca')">ACERCA DE MÍ</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="mostrarSeccion('portafolio')">PORTAFOLIO</a></li>
+        <li class="nav-item"><a class="nav-link" href="#" onclick="mostrarSeccion('contacto')">CONTACTO</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="container mt-4">
+    <div id="inicio" class="seccion">
+      <div class="text-center">
+        <img src="https://media.glamour.es/photos/616f91df303e546fa7901824/1:1/w_2056,h_2056,c_limit/626442.jpg" height="200px">
+        <h1 class="mt-3">YENY MARGOT</h1>
+        <p class="lead">Soy una persona divertida,loca, sociable, tambien me gusta hacer de todo, hacer deporte, bailar,
+          cantar, que practicamente le entra a todo y no se queda quieta .</p>
+      </div>
+    </div>
+
+    <div id="acerca" class="seccion d-none">
+      <h2 class="text-center font-weight-bold">Acerca de mí</h2>
+      <p class="text-muted text-center">YENY MARGOT MAQUERA COAQUIRA</p>
+      <p>¡Hola! Soy Yeny Margot
+        Soy una persona alegre, sociable y creativa. Me gusta de todo: bailar, escuchar musica, hacer deporte, probar
+        cosas nuevas y disfrutar cada momento. Me considero versatil y abierta a diferentes experiencias. Siempre busco
+        aprender algo nuevo, adaptarme a los cambios y disfrutar de la vida con buena energia.</p>
+      <img src="https://sm.ign.com/ign_es/screenshot/default/legolasportada_31dj.jpg" alt="Imagen centrada"
+        class="mx-auto d-block" width="300">
+    </div>
+    <div id="portafolio" class="seccion d-none">
+      <h2 class="text-center font-weight-bold">Portafolio</h2>
+      <div class="row mt-4">
+        <div class="col-md-3 mb-4" style="text-align:center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRe18UCNusTxnG26qn8LvBIsq8drCbwg_azt-qzLWBhyZCBV8Zxx050GA-O82a1O9PYaQ&usqp=CAU"
+            class="img-fluid rounded">
+          <p class="portfolio-title mt-2">DIARIO</p>
+          <p class="text-muted">son momentos de mi vida que pase, recuerdos bonitos que no se olvidan y tambien malos momentos pero todo eso es el proceso de nuestras vidas.</p>
+        </div>
+        <div class="col-md-3 mb-4" style="text-align:center">
+          <img src="https://larepublica.cronosmedia.glr.pe/original/2022/04/29/626c5590fa537a2d2103a276.jpg"
+            class="img-fluid rounded">
+          <p class="portfolio-title mt-2">DANZA</p>
+          <p class="text-muted">es un momento que siempre va en mi vida, que bailo con esas ganas como si no hubiera un mañana, que los malos momentos se olvidan y el corazon descanza y se  disfruta. "bailo con el corazon, no solo con los pies" </p>
+        </div>
+        <div class="col-md-3 mb-4" style="text-align:center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-Vz6ILyZggRTxjQQWZw7ahABRrWyiXJK-3GV2qEVxF54FS7LlX38pPBqc00agY8RU3yg&usqp=CAU"
+            class="img-fluid rounded">
+          <p class="portfolio-title mt-2">CAPIBARA</p>
+          <p class="text-muted">"me dicen capibara porque soy chill hasta cuando hay lio" </p>
+        </div>
+        <div class="col-md-3 mb-4" style="text-align:center">
+          <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJd_Vr_98-vWsWGlRFvOxExtxaizxGdRDRefPr2_RDZ0fM3nvyWmoHo5PBD5ifwiTXpw&usqp=CAU"
+            class="img-fluid rounded">
+          <p class="portfolio-title mt-2">DJ. PACHITA</p>
+          <p class="text-muted">"me llaman DJ. panchita,y aunque aun no se mezclar pistas ni tengo una consola, tengo lo mas importante: las ganas, el ritmo en el corazon y la ilusion de hacer vibrar a otros  con la musica. No naci sabiendo, pero si con la pasion."</p>
+        </div>
+        <div class="col-md-3 mb-4" style="text-align:center">
+          <img src="https://larepublica.cronosmedia.glr.pe/original/2022/04/29/626c5590fa537a2d2103a276.jpg"
+            class="img-fluid rounded">
+          <p class="portfolio-title mt-2">METAS</p>
+          <p class="text-muted">“Quiero lograr una carrera universitaria que me impulse a crecer como persona y profesional, sin dejar de bailar. Sueño con dominar muchas danzas y, sobre todo, brillar en el huaylash y la marinera, porque en cada paso llevo el orgullo de mi cultura y la fuerza de mis metas.”</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="contacto" class="seccion d-none">
+      <h3 class="text-center font-weight-bold">Contáctenos</h3>
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <form>
+            <div class="form-group"><label>Nombres</label><input type="text" class="form-control" /></div>
+            <div class="form-group"><label>Apellidos</label><input type="text" class="form-control" /></div>
+            <div class="form-group"><label>E-mail</label><input type="email" class="form-control" /></div>
+            <div class="form-group"><label>Asunto</label><textarea class="form-control" rows="2"></textarea></div>
+            <button type="submit" class="btn btn-info">Enviar</button> 
+            
+          </form>
+        </div>
+        <div class="col-md-6 d-flex align-items-center justify-content-center">
+        <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3902.349265718417!2d-70.2504937!3d-16.0839939!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x915c5c457acfb30f%3A0x19cf1c050f8c5e4b!2sIlave%2C%20Puno!5e0!3m2!1ses!2spe!4v1627345261670!5m2!1ses!2spe" 
+            width="100%" 
+            height="300" 
+            style="border:1px solid #999;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+        </div>
+      
+        </div>
+      </div>
+    </div>
+  </div>
+  
+
+  <div class="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQrJd_Vr_98-vWsWGlRFvOxExtxaizxGdRDRefPr2_RDZ0fM3nvyWmoHo5PBD5ifwiTXpw&usqp=CAUSS">
+    <div class="row text-center">
+      <div class="col-md-4">
+        <h6>DIRECCIÓN</h6>
+        <p>Ilave, Puno, Perú</p>
+      </div>
+      <div class="col-md-4">
+        <h6>REDES SOCIALES</h6>
+        <p><i class="fa fa-github fa-2x mx-2"></i><i class="fa fa-facebook-square fa-2x mx-2"></i><i
+            class="fa fa-user-circle fa-2x mx-2"></i></p>
+      </div>
+      <div class="col-md-4">
+        <h6>ESPECIALIDAD</h6>
+        <p>Computación e informática<br>Diseño Gráfico</p>
+      </div>
+    </div>
+  </div>
+  <footer class="bg-dark text-white text-center py-2">yeny margot</footer>
+
+  <script>
+    function mostrarSeccion(id) {
+      document.querySelectorAll('.seccion').forEach(seccion => seccion.classList.add('d-none'));
+      document.getElementById(id).classList.remove('d-none');
+      document.querySelectorAll('.nav-link').forEach(link => link.classList.remove('active'));
+      const activeLink = Array.from(document.querySelectorAll('.nav-link')).find(link => link.innerText.toUpperCase() === id.toUpperCase());
+      if (activeLink) activeLink.classList.add('active');
+    }
+  </script>
+</body>
+
+</html>
